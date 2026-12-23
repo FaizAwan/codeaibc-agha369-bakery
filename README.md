@@ -1,2 +1,5 @@
-# codeaibc-agha369-bakery
-bakery by Muhammad Masna
+# bakery
+
+Built by **Muhammad Masna** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/agha369/bakery/
